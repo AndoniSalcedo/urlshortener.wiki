@@ -95,5 +95,7 @@ __OK_200__
  
 `accessToken: String` : "Bearer [TOKEN]" token to authenticate the user
 
+## /obtain
 
+__OK_200__ return two random adds 
 
